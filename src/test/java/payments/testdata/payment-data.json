@@ -1,0 +1,7 @@
+{
+  "paymentReference": "TEST-PAY-001",
+  "amount": 3500.00,
+  "currency": "GBP",
+  "beneficiaryBIC": "BARCGB22",
+  "charges": "SHA"
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Document>
+    <PmtRtr>
+
+        <GrpHdr>
+            <MsgId>RETURN-001</MsgId>
+        </GrpHdr>
+
+        <TxInf>
+
+            <OrgnlEndToEndId>#(originalPaymentReference)</OrgnlEndToEndId>
+
+            <RtrId>#(returnReference)</RtrId>
+
+            <RtrdIntrBkSttlmAmt Ccy="GBP">1000.00</RtrdIntrBkSttlmAmt>
+
+            <RtrRsnInf>
+                <Rsn>
+                    <Cd>AC01</Cd>
+                </Rsn>
+            </RtrRsnInf>
+
+        </TxInf>
+
+    </PmtRtr>
+</Document>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="Document">
+
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="FIToFICstmrCdtTrf">
+
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <xs:element name="GrpHdr">
+
+                                <xs:complexType>
+                                    <xs:sequence>
+
+                                        <xs:element
+                                                name="MsgId"
+                                                type="xs:string"/>
+
+                                        <xs:element
+                                                name="NbOfTxs"
+                                                type="xs:int"/>
+
+                                    </xs:sequence>
+                                </xs:complexType>
+
+                            </xs:element>
+
+                            <xs:element name="CdtTrfTxInf">
+
+                                <xs:complexType>
+                                    <xs:sequence>
+
+                                        <xs:element
+                                                name="PmtId"
+                                                type="xs:anyType"/>
+
+                                        <xs:element
+                                                name="IntrBkSttlmAmt"
+                                                type="xs:anyType"/>
+
+                                        <xs:element
+                                                name="CdtrAgt"
+                                                type="xs:anyType"/>
+
+                                    </xs:sequence>
+                                </xs:complexType>
+
+                            </xs:element>
+
+                        </xs:sequence>
+                    </xs:complexType>
+
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+
+    </xs:element>
+
+</xs:schema>

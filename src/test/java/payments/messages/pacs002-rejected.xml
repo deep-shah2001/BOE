@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Document>
+    <FIToFIPmtStsRpt>
+
+        <GrpHdr>
+            <MsgId>STATUS-REJECT-001</MsgId>
+        </GrpHdr>
+
+        <OrgnlGrpInfAndSts>
+            <OrgnlMsgId>#(originalPaymentReference)</OrgnlMsgId>
+            <OrgnlMsgNmId>pacs.008</OrgnlMsgNmId>
+        </OrgnlGrpInfAndSts>
+
+        <TxInfAndSts>
+
+            <OrgnlEndToEndId>#(originalPaymentReference)</OrgnlEndToEndId>
+
+            <TxSts>RJCT</TxSts>
+
+            <StsRsnInf>
+                <Rsn>
+                    <Cd>AC01</Cd>
+                </Rsn>
+                <AddtlInf>Invalid beneficiary account number</AddtlInf>
+            </StsRsnInf>
+
+        </TxInfAndSts>
+
+    </FIToFIPmtStsRpt>
+</Document>

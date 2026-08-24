@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Document>
+    <FIToFICstmrCdtTrf>
+
+        <GrpHdr>
+            <MsgId>PAY-10001</MsgId>
+            <NbOfTxs>1</NbOfTxs>
+        </GrpHdr>
+
+        <CdtTrfTxInf>
+
+            <PmtId>
+                <EndToEndId>E2E-10001</EndToEndId>
+            </PmtId>
+
+            <IntrBkSttlmAmt Ccy="GBP">1000.00</IntrBkSttlmAmt>
+
+            <Dbtr>
+                <Nm>Test Customer</Nm>
+            </Dbtr>
+
+            <Cdtr>
+                <Nm>Test Beneficiary</Nm>
+            </Cdtr>
+
+            <CdtrAgt>
+                <BICFI>BARCGB22</BICFI>
+            </CdtrAgt>
+
+        </CdtTrfTxInf>
+
+    </FIToFICstmrCdtTrf>
+</Document>

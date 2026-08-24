@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Document>
+    <FIToFIPmtStsRpt>
+
+        <GrpHdr>
+            <MsgId>STATUS-001</MsgId>
+        </GrpHdr>
+
+        <OrgnlGrpInfAndSts>
+            <OrgnlMsgId>#(originalPaymentReference)</OrgnlMsgId>
+            <OrgnlMsgNmId>pacs.008</OrgnlMsgNmId>
+        </OrgnlGrpInfAndSts>
+
+        <TxInfAndSts>
+            <OrgnlEndToEndId>#(originalPaymentReference)</OrgnlEndToEndId>
+            <TxSts>#(paymentStatus)</TxSts>
+        </TxInfAndSts>
+
+    </FIToFIPmtStsRpt>
+</Document>

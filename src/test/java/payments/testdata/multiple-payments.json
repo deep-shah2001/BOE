@@ -1,0 +1,20 @@
+[
+  {
+    "amount": 1000,
+    "currency": "GBP",
+    "bic": "BARCGB22",
+    "charges": "SHA"
+  },
+  {
+    "amount": 2500,
+    "currency": "USD",
+    "bic": "CHASUS33",
+    "charges": "OUR"
+  },
+  {
+    "amount": 750,
+    "currency": "EUR",
+    "bic": "DEUTDEFF",
+    "charges": "BEN"
+  }
+]
